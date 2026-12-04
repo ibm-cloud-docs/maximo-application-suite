@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-06-04"
+  years: 2026
+lastupdated: "2026-12-04"
 
 subcollection: maximo-application-suite
 
@@ -45,7 +45,7 @@ Change management includes tasks such as deployment, configuration, upgrades, pa
 
 | Task | {{site.data.keyword.IBM_notm}} Responsibilities | Your Responsibilities |
 |----------|-----------------------|--------|
-| Keep deployed services and resources up to date | N/A | Apply fixes and updates to the compute resources that are created from the deployable architecture. You also must keep your {{site.data.keyword.prodname_imas_short}} instances up to date. For more information, see [Upgrading {{site.data.keyword.prodname_imas_short}}](https://www.ibm.com/docs/en/masv-and-l/cd?topic=upgrading-maximo-application-suite-versions) {: external}. \n Note that the following resources are not updated through the deployable architecture unless otherwise indicated.   \n * [Red Hat OpenShift clusters](/docs/openshift?topic=openshift-update)  \n * [Kubernetes lusters, worker nodes, and cluster components](/docs/containers?topic=containers-update) \n |
+| Keep deployed services and resources up to date | N/A | Apply fixes and updates to the compute resources that are created from the deployable architecture. You also must keep your {{site.data.keyword.prodname_imas_short}} instances up to date. For more information, see [Upgrading {{site.data.keyword.prodname_imas_short}}](https://www.ibm.com/docs/en/masv-and-l/cd?topic=upgrading-maximo-application-suite-versions){: external}. \n Note that the following resources are not updated through the deployable architecture unless otherwise indicated.   \n * [Red Hat OpenShift clusters](/docs/openshift?topic=openshift-update)  \n * [Kubernetes lusters, worker nodes, and cluster components](/docs/containers?topic=containers-update) \n |
 |Creation of the {{site.data.keyword.cloud}} deployable architectures| {{site.data.keyword.IBM_notm}} provides the base pattern as a deployable architecture for instantiation through Terraform.  | N/A |
 |Must use supported version of {{site.data.keyword.cloud}} Terraform Provider.| {{site.data.keyword.IBM_notm}} publishes Terraform provider of all Terraform enabled services on {{site.data.keyword.cloud}}.  | Customers should use the latest major version. Terraform Providers version requirements are documented within the `version.tf` file for each deployable architecture. |
 |Third-party Terraform Providers used within templates| N/A  | Customer is responsible for any use of third-party Terraform code that is used with the deployable architecture. |

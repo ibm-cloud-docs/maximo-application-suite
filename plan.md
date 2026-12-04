@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-10-07"
+  years: 2026
+lastupdated: "2026-12-04"
 
 keywords: deployable architecure, maximo application suite
 
@@ -101,7 +101,7 @@ For more information, see [how to request specific license keys for IBM software
 Your {{site.data.keyword.cloud_notm}} account's API key. The user who owns this key must be assigned the Administrator role.
 
 If you do not have the API key, see
-[Managing user API keys](/docs/account?topic=account-userapikey&interface=ui).
+[Managing user API keys](/docs/iam?topic=iam-userapikey&interface=ui). 
 
 ### Known limitations
 {: #knownlimitations-rhocp}
