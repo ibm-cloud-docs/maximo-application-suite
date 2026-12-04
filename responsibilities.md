@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2025
-lastupdated: "2025-06-04"
+  years: 2026
+lastupdated: "2026-12-04"
 
 subcollection: maximo-application-suite
 
@@ -45,7 +45,7 @@ Change management includes tasks such as deployment, configuration, upgrades, pa
 
 | Task | {{site.data.keyword.IBM_notm}} Responsibilities | Your Responsibilities |
 |----------|-----------------------|--------|
-| Keep deployed services and resources up to date | N/A | Apply fixes and updates to the compute resources that are created from the deployable architecture. You also must keep your {{site.data.keyword.prodname_imas_short}} instances up to date. For more information, see [Upgrading {{site.data.keyword.prodname_imas_short}}](https://www.ibm.com/docs/en/masv-and-l/cd?topic=upgrading-maximo-application-suite-versions) {: external}. \n Note that the following resources are not updated through the deployable architecture unless otherwise indicated.   \n * [Red Hat OpenShift clusters](/docs/openshift?topic=openshift-update)  \n * [Kubernetes lusters, worker nodes, and cluster components](/docs/containers?topic=containers-update) \n |
+| Keep deployed services and resources up to date | N/A | Apply fixes and updates to the compute resources that are created from the deployable architecture. You also must keep your {{site.data.keyword.prodname_imas_short}} instances up to date. For more information, see [Upgrading {{site.data.keyword.prodname_imas_short}}](https://www.ibm.com/docs/en/masv-and-l/cd?topic=upgrading-maximo-application-suite-versions){: external}. \n Note that the following resources are not updated through the deployable architecture unless otherwise indicated.   \n * [Red Hat OpenShift clusters](/docs/openshift?topic=openshift-update)  \n * [Kubernetes lusters, worker nodes, and cluster components](/docs/containers?topic=containers-update) \n |
 |Creation of the {{site.data.keyword.cloud}} deployable architectures| {{site.data.keyword.IBM_notm}} provides the base pattern as a deployable architecture for instantiation through Terraform.  | N/A |
 |Must use supported version of {{site.data.keyword.cloud}} Terraform Provider.| {{site.data.keyword.IBM_notm}} publishes Terraform provider of all Terraform enabled services on {{site.data.keyword.cloud}}.  | Customers should use the latest major version. Terraform Providers version requirements are documented within the `version.tf` file for each deployable architecture. |
 |Third-party Terraform Providers used within templates| N/A  | Customer is responsible for any use of third-party Terraform code that is used with the deployable architecture. |
@@ -63,7 +63,7 @@ Change management includes tasks such as deployment, configuration, upgrades, pa
 |{{site.data.keyword.cloud_notm}} resource outages or issues that occur during automated template execution by using {{site.data.keyword.cloud_notm}} Terraform Provider| {{site.data.keyword.IBM_notm}} reports outages for any cloud resources on the [Status page](https://cloud.ibm.com/status){: external}.  | Customers can redeploy after issue is resolved. |
 |{{site.data.keyword.cloud_notm}} catalog and private catalog support| {{site.data.keyword.IBM_notm}} provides a way for you to discover available deployable architectures in our public catalog and save your versions to a private catalog.  | N/A |
 |Provide ability for drift detection| {{site.data.keyword.IBM_notm}} notifies you if your instantiated resources differ from the base pattern.  | Customer decides when to remediate any configurations detected in drift detection. |
-| Pulling deployable architecture changes into a project| {{site.data.keyword.IBM_notm}} provides the ability for customers to update the version of a deployable architecture in a project if a new version becomes available. | Customers are notified when a [new deployable architecture version](/docs/secure-enterprise?topic=secure-enterprise-needs-attention-projects#na-version-update) is available so they can update their project. Customers can save their existing project data through an API, CLI, or by [exporting the project.json](/docs/secure-enterprise?topic=secure-enterprise-setup-project&interface=ui#json-export&interface=ui) from the **UI** tab. The saved information can be used as backup or as rollover plan if an issue exists. Customers can then test the deployable architecture changes by deploying in a development or test environment before they deploy to production.  These actions can all be completed within the same project. |
+| Pulling deployable architecture changes into a project| {{site.data.keyword.IBM_notm}} provides the ability for customers to update the version of a deployable architecture in a project if a new version becomes available. | Customers are notified when a [new deployable architecture version](docs/secure-enterprise?topic=secure-enterprise-needs-attention-projects#na-version-update) is available so they can update their project. Customers can save their existing project data through an API, CLI, or by [exporting the project.json](/docs/secure-enterprise?topic=secure-enterprise-setup-project&interface=ui#json-export&interface=ui) from the **UI** tab. The saved information can be used as backup or as rollover plan if an issue exists. Customers can then test the deployable architecture changes by deploying in a development or test environment before they deploy to production.  These actions can all be completed within the same project. |
 |Provide notice of end of support| {{site.data.keyword.IBM_notm}} provides notice through regular channels.  | N/A |
 {: row-headers}
 {: caption="Responsibilities for change management" caption-side="bottom"}
